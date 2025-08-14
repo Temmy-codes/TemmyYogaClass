@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Temmy Yoga Class</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-image">
+      <img src="https://media.journoportfolio.com/users/427887/images/d8457a21-9e2f-43e9-8ea6-b33a205df853_max-600.jpeg" alt="Yoga Pose">
+    </div>
+    <div class="hero-text">
+      <h1>TEMMY YOGA CLASS</h1>
+      <p>Practice with me from anywhere</p>
+    </div>
+  </section>
+
+  <div class="form-section">
+    <h2>Register for My Online Yoga Class</h2>
+    <form action="https://formspree.io/f/xeoknnwp" method="POST">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="whatsapp">WhatsApp Number</label>
+      <input type="tel" id="whatsapp" name="whatsapp" required />
+
+      <label for="class">Interested In:</label>
+      <select id="class" name="class" required>
+        <option value="" disabled selected>Select an option</option>
+        <option value="Live Zoom Class">Live Zoom Class</option>
+        <option value="Pre-recorded Videos">Pre-recorded Videos</option>
+        <option value="Both">Both</option>
+      </select>
+
+      <label for="message">Message (Optional)</label>
+      <textarea id="message" name="message" rows="4" placeholder="Tell me your personal goal for joining this class..."></textarea>
+
+      <button type="submit">Register Now</button>
+    </form>
+
+    <div class="portfolio">
+      <p>Find my socials, content and more 👉 <a href="http://maryesso.journoportfolio.com" target="_blank">Portfolio Website</a></p>
+    </div>
+  </div>
+
+</body>
+</html>
+
